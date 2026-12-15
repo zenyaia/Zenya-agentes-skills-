@@ -6,8 +6,9 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (60)
+## Skills (61)
 
+- `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
 - `skills/ai_sdr_audio_funnel`
 - `skills/algorithmic_art_p5`
