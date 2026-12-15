@@ -1,0 +1,5 @@
+name: animated_caption_styles
+title: Animated Caption Styles
+description: Catálogo de estilos de legenda animada palavra a palavra (caixa de destaque, karaokê, pop, editorial) nas cores da Zenya, com faster-whisper local, safe zones, rotação de formato entre peças e export MP4/SRT/VTT/ASS.
+category: Creation
+include_in_prompt: true
