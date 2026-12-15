@@ -1,0 +1,5 @@
+name: searchable_footage_archive
+title: Searchable Footage Archive
+description: Index recordings with timed transcripts, speakers and scenes so footage can be searched by meaning and selections exported as cut lists or EDL/XML.
+category: Creation
+include_in_prompt: true

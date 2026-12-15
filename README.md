@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (53)
+## Skills (60)
 
 - `skills/aggressive_video_cutting`
 - `skills/ai_sdr_audio_funnel`
@@ -15,6 +15,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/animated_explainer_video`
 - `skills/architecture_diagrams`
 - `skills/authorized_video_download`
+- `skills/background_removal_cutout`
 - `skills/blender_3d_workflows`
 - `skills/branded_carousel_design`
 - `skills/branded_motion_graphics_pack`
@@ -26,7 +27,9 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/codebase_knowledge_graph`
 - `skills/cold_prospecting_guardrails`
 - `skills/color_grading`
+- `skills/conversational_timeline_editing`
 - `skills/design_reference_libraries`
+- `skills/editor_caption_bridge`
 - `skills/ffmpeg_video_operations`
 - `skills/focus_friendly_answers`
 - `skills/frontend_visual_design`
@@ -37,15 +40,19 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/hypit_video_direction`
 - `skills/kinetic_type_motion`
 - `skills/launch_brag_video`
+- `skills/lipsync_dubbing_workflow`
 - `skills/marketing_growth_playbook`
 - `skills/measured_motion_direction`
 - `skills/motion_design_lottie`
 - `skills/motion_reference_rebuild`
+- `skills/narrated_video_assembly`
 - `skills/pptx_deck_production`
 - `skills/product_demo_walkthrough`
 - `skills/raw_take_reel_editor`
+- `skills/ready_to_post_clip_packaging`
 - `skills/reel_talking_head_edit`
 - `skills/remotion_video_production`
+- `skills/searchable_footage_archive`
 - `skills/short_clip_reframing`
 - `skills/shorts_extraction`
 - `skills/speech_transcription_srt`

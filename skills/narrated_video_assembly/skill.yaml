@@ -1,0 +1,5 @@
+name: narrated_video_assembly
+title: Narrated Video Assembly
+description: Assemble narrated videos end to end from owned footage with approved script, proof-matched clips, Brazilian narration, karaoke captions and review gates.
+category: Creation
+include_in_prompt: true

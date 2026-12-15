@@ -1,0 +1,5 @@
+name: conversational_timeline_editing
+title: Conversational Timeline Editing
+description: Edit a real multi-track timeline by conversation and transcript, with reversible named operations, face-safe captions and an editable project plus export.
+category: Creation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ready_to_post_clip_packaging
+title: Ready-to-Post Clip Packaging
+description: Turn chosen clips into ready-to-post packages with vertical video, cover variants, title, post caption and a publishing queue, without inventing claims.
+category: Creation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: background_removal_cutout
+title: Background Removal Cutout
+description: Cut out people or products from image and video with clean alpha edges and composite them onto brand backgrounds, local-first and cost-aware.
+category: Creation
+include_in_prompt: true

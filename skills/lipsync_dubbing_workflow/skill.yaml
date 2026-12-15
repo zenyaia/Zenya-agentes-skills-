@@ -1,0 +1,5 @@
+name: lipsync_dubbing_workflow
+title: Lip-Sync Dubbing Workflow
+description: Prepare and quality-check lip-sync dubbing with consent, GPU/model requirements stated up front, and frame-level mouth QA before any delivery.
+category: Creation
+include_in_prompt: true

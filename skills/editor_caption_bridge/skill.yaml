@@ -1,0 +1,5 @@
+name: editor_caption_bridge
+title: Editor Caption Bridge
+description: Local automatic captions with speaker diarization and per-speaker styling, delivered as SRT/VTT/word-timing JSON for editors and platforms.
+category: Creation
+include_in_prompt: true
