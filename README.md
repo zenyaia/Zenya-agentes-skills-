@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (69)
+## Skills (70)
 
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
@@ -42,6 +42,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/html_video_composition`
 - `skills/hyperframes_launch_compositions`
 - `skills/hypit_video_direction`
+- `skills/keyboard_sound_design`
 - `skills/kinetic_type_motion`
 - `skills/launch_brag_video`
 - `skills/lipsync_dubbing_workflow`
@@ -78,7 +79,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-## Relatórios (12)
+## Relatórios (13)
 
 - `relatorios/RELATORIO-12-SKILLS.md`
 - `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
@@ -90,5 +91,6 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `relatorios/RELATORIO-AFTER-EFFECTS.md`
 - `relatorios/RELATORIO-AWESOME-VIDEO-SKILLS.md`
 - `relatorios/RELATORIO-BANG-VOX-HUASHU-DRAWING.md`
+- `relatorios/RELATORIO-KEYBOARDSOUNDS.md`
 - `relatorios/RELATORIO-LEVA-VIDEO-3.md`
 - `relatorios/RELATORIO-OPENMONTAGE.md`
