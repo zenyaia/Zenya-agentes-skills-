@@ -1,0 +1,5 @@
+name: pptx_deck_production
+title: PPTX Deck Production
+description: Create, edit and quality check PowerPoint decks and templates with one message per slide, a real theme and layouts, native charts and visual proof of every slide.
+category: Work and knowledge
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: algorithmic_art_p5
+title: Algorithmic Art with p5
+description: Create original generative art with seeded randomness, flow fields and particle systems in p5.js or canvas, with reproducible parameters and an interactive viewer.
+category: Creation
+include_in_prompt: true

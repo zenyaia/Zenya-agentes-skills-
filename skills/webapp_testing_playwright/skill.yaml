@@ -1,0 +1,5 @@
+name: webapp_testing_playwright
+title: Webapp Testing with Playwright
+description: Test local and deployed web apps in a real browser with reconnaissance first, screenshots, console logs and repeatable checks for layout, motion and flows.
+category: Work and knowledge
+include_in_prompt: true

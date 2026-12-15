@@ -1,0 +1,36 @@
+name: branded_carousel_design
+title: Branded Carousel Design
+description: Design branded social carousels and post artwork in the approved visual style with varied layouts, fitted text and a full finish check before presenting or publishing.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:87d1baaf-8ed0-4e00-b597-71cf423f6894
+  - message:36b6d3f2-1eda-43a0-8fa6-04902e573d0f
+  - message:64ff27d6-9a62-4782-bbd3-cdd4a3156b3f
+  - message:f9e719ee-f08a-444a-a6a9-e0b6e9d10eb4
+  - message:7cad8cd0-8b52-4f1c-9abd-1ce955e450ca
+  - message:bf89d765-38dc-4e1b-bdc3-6a81192f4301
+  - message:9917bacc-9359-4f72-8c26-52798b02b4c6
+  - message:c3e35fc2-ef38-4a56-9f08-5f52bc4404cd
+  - message:96f713dc-5bc4-47ac-a7de-474f7c495f63
+  - message:77bd280b-bc9d-4946-bd9c-77df1062292e
+  - message:3edc0f7e-3413-4a57-86ca-b34ba7dd2757
+  - message:17b9e4f9-da1e-42ab-8aaf-e3a0368d713a
+  - message:8ed546d0-3ff1-48b5-aa1c-0d608219ac94
+  - message:1a1b124f-f0bb-4e98-a842-5e36733d4d48
+  - message:e484c32b-c9f2-499c-a63a-8446a14febdd
+  - message:e68ca762-98d8-4d2f-884a-63c7910bdc8b
+  - message:d283a488-d480-4d8f-8363-abe88d516032
+  - message:0c47618b-9cbf-414c-ba9e-9fc8f4776760
+  - message:3aab9efa-87b7-4610-a324-d54c47d72b2f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In branded carousel and post artwork tasks in the window, at least 80 percent reach approval with no more than one correction turn about repeated layout, text overflow, logo quality including a wrong third party logo, stray generated artifacts, seam alignment, a sequence mismatch after a tool switch, flat product mockups or leaving the approved style, and no design tool connection is started before its free plan capability for the needed operation is verified, compared with the evidence window where one night of artwork drew repeated redo requests on each of those points and several tool connections stalled on free plan limits.
+    window_days: 21
+  rationale: The evidence window shows the same artwork failure repeating across many pieces in one night. Cards came back with letters overflowing, layouts identical from post to post, a blurred logo, crooked neighboring cards that did not connect at the seam, and a redesign that left the approved clean style for a full lilac editorial look after the user had approved the clean direction, drawing an explicit correction. The user also asked for card by card copy and a first card before the rest when bringing a new reference, and approved pieces were at risk of being changed in later rounds. Social Publishing covers captions, approval of the exact post and publishing, but does not teach layout variation inside an approved style, text fit and seam checks, freezing approved cards, or reference adaptation without copying. In parallel, the search for a better design tool chained through several connections that stalled on free plan limits, credit use or a missing operation, with the user repeatedly asking what is free and whether a plan or credits were required. This skill locks the approved style, maps varied layouts, requires a contact sheet finish check before presenting, and verifies free plan capability for the exact operation before any signup or connection. The next day of artwork still drew corrections for a wrong third party logo, a stray small square at the top of cards, a first card made in one generator not matching the rest of the sequence and flat product mockups rejected as too simple. The skill now requires official asset files for third party logos, a corner and top edge artifact scan, one rendering route per set with earlier cards remade after a tool switch, and mockups built from real blurred screenshots at the depth of the reference.
+  needs_review: false
+  review_after: 2027-01-04T06:53:00.000000+00:00
+  reviewed_at: 2026-12-14T06:53:00.000000+00:00

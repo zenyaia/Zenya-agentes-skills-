@@ -1,0 +1,5 @@
+name: youtube_channel_agent
+title: YouTube Channel Agent
+description: Operate a YouTube channel end to end without publishing: scripts, hooks, title and thumbnail packaging, edit lists, comments, planning, retention, Shorts, SEO, chapters and audits.
+category: Creation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: visual_html_explainer
+title: Visual HTML Explainer
+description: Turn systems, diffs, plans, comparisons and data into a self contained HTML page where figures lead and text only labels, with a visual check before delivery.
+category: Creation
+include_in_prompt: true

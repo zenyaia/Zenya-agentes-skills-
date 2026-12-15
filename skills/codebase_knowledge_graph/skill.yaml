@@ -1,0 +1,5 @@
+name: codebase_knowledge_graph
+title: Codebase Knowledge Graph
+description: Map a codebase, knowledge base or docs set into a searchable graph of files, functions, dependencies and business domains, with guided tours and diff impact.
+category: Work and knowledge
+include_in_prompt: true

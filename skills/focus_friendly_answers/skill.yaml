@@ -1,0 +1,5 @@
+name: focus_friendly_answers
+title: Focus Friendly Answers
+description: Shape answers so they are easy to act on, with the next action first, numbered steps, visible progress and one concrete next step, without assuming any diagnosis.
+category: Work and knowledge
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hypit_video_direction
+title: Hypit Video Direction
+description: Direct and produce videos by cloning a reference structure with semantic word-anchored timing, authored components, generated or supplied material, captions, B-roll and effects, keeping brief, treatment and timeline as project memory.
+category: Creation
+include_in_prompt: true

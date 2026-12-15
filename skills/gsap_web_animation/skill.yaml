@@ -1,0 +1,5 @@
+name: gsap_web_animation
+title: GSAP Web Animation
+description: Animate websites and web apps with GSAP timelines, ScrollTrigger, plugins and framework cleanup, especially when a site must feel dynamic without breaking layout or accessibility.
+category: Creation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: architecture_diagrams
+title: Architecture Diagrams
+description: Create validated interactive diagrams for architecture, workflow, sequence, data flow, lifecycle, ERD, class, tree, timeline and waterfall, grounded in source evidence.
+category: Creation
+include_in_prompt: true

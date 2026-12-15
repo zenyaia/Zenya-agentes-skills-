@@ -1,0 +1,5 @@
+name: aggressive_video_cutting
+title: Aggressive Video Cutting
+description: Cut long recordings down aggressively by removing silences, fillers, hedges, false starts and retakes while preserving laughs, comic pauses and meaning.
+category: Creation
+include_in_prompt: true

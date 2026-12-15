@@ -1,0 +1,5 @@
+name: caveman_concise_style
+title: Caveman Concise Style
+description: Answer briefly with the result first and every fact kept, when the user asks for short, direct or low token replies, without cryptic or rude phrasing.
+category: Work and knowledge
+include_in_prompt: true

@@ -1,0 +1,54 @@
+# Zenya Agent Skills
+
+Skills adaptadas da Zenya IA para agentes de vídeo, design, marketing e operação comercial.
+
+Cada pasta em `skills/` é uma skill própria, reescrita a partir de referências públicas com as regras da Zenya IA por cima: identidade DeepPurpura #030316, MagnumPurple #C783FE e branco, visual slim e clean, sistema real sem promessas genéricas, sem preços ou resultados inventados.
+
+Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
+
+## Skills (42)
+
+- `skills/aggressive_video_cutting`
+- `skills/ai_sdr_audio_funnel`
+- `skills/algorithmic_art_p5`
+- `skills/anatomy_isometric_explainer`
+- `skills/animated_explainer_video`
+- `skills/architecture_diagrams`
+- `skills/blender_3d_workflows`
+- `skills/branded_carousel_design`
+- `skills/branded_motion_graphics_pack`
+- `skills/canvas_poster_design`
+- `skills/caveman_concise_style`
+- `skills/code_animation_style_pack`
+- `skills/codebase_knowledge_graph`
+- `skills/cold_prospecting_guardrails`
+- `skills/color_grading`
+- `skills/design_reference_libraries`
+- `skills/focus_friendly_answers`
+- `skills/frontend_visual_design`
+- `skills/gsap_web_animation`
+- `skills/herk_review_gated_editing`
+- `skills/hyperframes_launch_compositions`
+- `skills/hypit_video_direction`
+- `skills/launch_brag_video`
+- `skills/marketing_growth_playbook`
+- `skills/measured_motion_direction`
+- `skills/motion_design_lottie`
+- `skills/pptx_deck_production`
+- `skills/raw_take_reel_editor`
+- `skills/reel_talking_head_edit`
+- `skills/remotion_video_production`
+- `skills/short_clip_reframing`
+- `skills/shorts_extraction`
+- `skills/spoken_video_finishing`
+- `skills/static_site_publishing_verification`
+- `skills/ui_ux_design_system`
+- `skills/vertical_video_editing`
+- `skills/video_spec_briefing`
+- `skills/viral_hooks`
+- `skills/visual_html_explainer`
+- `skills/webapp_testing_playwright`
+- `skills/youtube_channel_agent`
+- `skills/youtube_strategy_system`
+
+Atualizado em 2026-12-15.

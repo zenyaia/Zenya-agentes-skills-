@@ -1,0 +1,5 @@
+name: short_clip_reframing
+title: Short Clip Reframing
+description: Turn long videos into vertical clips with dialogue, action or hybrid moment detection, speaker-following reframe or split-screen, and word-by-word burned captions.
+category: Creation
+include_in_prompt: true

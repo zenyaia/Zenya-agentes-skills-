@@ -1,0 +1,28 @@
+name: cold_prospecting_guardrails
+title: Cold Prospecting Guardrails
+description: Run cold outreach on Instagram and WhatsApp with caps, opt-out protection and automation checks so scheduled sends do not spam, loop or re-approach refusals.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - scheduler job zenya-prospeccao-whatsapp-diaria run e7b5cede-5c0a-4072-bf9a-19d006469415
+  - message:assistant-msg-a2428804-6e62-436a-757f-8ce135785b0d
+  - message:assistant-msg-8f5a649c-3514-814e-0dd8-3af2973ab8f7
+  - message:assistant-msg-53b61308-01fa-df0e-9564-55b660ac23e6
+  - message:assistant-msg-cdc2225b-3504-3dcd-f38c-2008b3438891
+  - message:29081626-f9c3-46fe-8a4e-24a58dd7c033
+  - message:87f56d8c-5ca4-4a0c-b64e-820c30eff7a6
+  - message:35e04aed-62ed-4459-9bef-1a89503f1341
+  - message:assistant-msg-8dd4cf57-112a-0ec3-d943-96d2f622ebc9
+  - message:assistant-msg-bebbbfe2-ad60-e7b1-a839-33ef9bbfa603
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In cold prospecting tasks in the window, at least 80 percent complete with no re-approach after an opt-out, no automated reply after a refusal, no day over the cap once account automation messages are counted, no approval free promise broken by approval cards, no sends after a platform limit signal and no scheduled run that starts sending without a channel status check, compared with the evidence window where the SDR replied after refusals, the Instagram automation looped follow-ups, a daily limit blocked an extra batch and the WhatsApp scheduled job paused on a disconnected connection.
+    window_days: 21
+  rationale: The evidence window shows the same guardrail gap across two channels. On WhatsApp the scheduled job zenya-prospeccao-whatsapp-diaria failed on 2026-12-10 because the connection was disconnected and needed a user-only QR action, with none of the day's batch sent. In the pilot the SDR agent replied automatically even after refusals, and on Instagram the Bruna automation looped repeated follow-ups in one day with spam and lock risk. An extra batch hit a daily limit signal and the user then ordered a three day pause. Messaging covers a one-off or delegated conversation but does not teach a daily cap counted across extra batches, a stop on the first limit signal, a permanent opt-out register, pausing cold automation agents, or a preflight channel check for scheduled sends. This skill adds those checks as one reusable method for cold outreach on any channel. A later run showed the cap counted only new contacts and follow ups while the account's own automation added welcome and thank you messages, pushing the day past the cap and replying after a refusal, and the user still had to approve sends after being told none was needed. The skill now counts every outbound message from the account, requires an automation check or reserved headroom before a run, recounts from the threads before follow ups and forbids promising approval free sends while cards may appear.
+  needs_review: false
+  review_after: 2027-01-04T06:53:00.000000+00:00
+  reviewed_at: 2026-12-14T06:53:00.000000+00:00
+  run_id: sirun_2eaff56daa8b448086fe01dad13db0a6

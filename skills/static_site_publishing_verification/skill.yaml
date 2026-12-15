@@ -1,0 +1,24 @@
+name: static_site_publishing_verification
+title: Static Site Publishing and Verification
+description: Publish or update a static website through a hosting file manager and verify the live site, its lead form and its measurement setup before calling it done.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a268bb-222e-7de2-802e-8f568e0441a5
+  - b71e9c39-19aa-44de-9bca-f81dafadc04e
+  - assistant-msg-01a26917-800c-79e1-bba9-edd1c29bf1ac
+  - assistant-msg-01a268ef-d766-73bc-8907-2825421b01e8
+  - 44ea7f94-768e-4b16-ac9b-b49bccfa6c58
+  - assistant-msg-9f06afd4-e45a-bf47-5286-7a7262ea7914
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least 80 percent of static site publish or update tasks in the window are verified live on the first publishing pass with no repeat upload caused by wrong root folder, restrictive extracted file permissions, unchecked mobile or reduced motion behavior, or form to CRM field name mismatch.
+    window_days: 30
+  needs_review: false
+  rationale: The site launch in this window repeated the same publishing failures across many manual cycles. Extraction landed in a subfolder inside the document root so the domain showed the default page (assistant-msg-01a268bb-222e-7de2-802e-8f568e0441a5) and the move failed because the destination still named that subfolder (b71e9c39-19aa-44de-9bca-f81dafadc04e). Extracted files repeatedly arrived with 0660 permissions and returned 403, including a sitemap that regressed to 0660 after being overwritten and a terms page that stayed 0660 (assistant-msg-01a26917-800c-79e1-bba9-edd1c29bf1ac). Desktop motion was absent or partial on mobile until every section was expanded and checked (assistant-msg-01a268ef-d766-73bc-8907-2825421b01e8). The lead form webhook received events but created no deal because a transform script read Portuguese field names while the form sent English ones (44ea7f94-768e-4b16-ac9b-b49bccfa6c58; assistant-msg-9f06afd4-e45a-bf47-5286-7a7262ea7914). Skill and connector search found no existing skill covering static site publishing through a hosting file manager with live, mobile and lead path verification. The closest matches, file_hosting and form_design, cover sharing files and designing form questions, not document roots, extracted file permissions or webhook field mapping. This skill bundles pending changes into one upload, checks the served root and exact destination, sweeps permissions on new and overwritten files, verifies live URLs and mobile behavior, and proves the form to CRM path with the exact production payload. The two existing learned skills remain inside their measurement windows and are not touched, and the remaining delegated failures in the packet carry tool names and ids without error detail, so no separate proposal is grounded in them.
+  review_after: 2027-01-11T17:21:01.920218+00:00
+  reviewed_at: 2026-12-12T17:21:01.920218+00:00
+  run_id: sirun_3902987e9c8c4501a4b8c9d769101365

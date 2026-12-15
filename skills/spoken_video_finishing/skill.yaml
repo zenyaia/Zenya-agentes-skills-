@@ -1,0 +1,24 @@
+name: spoken_video_finishing
+title: Spoken Video Finishing
+description: Produce narrated and avatar videos with correct pronunciation, synced speech and readable text, then verify the final file before presenting it.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - evidence window 2026-12-07T17:14:42.871175+00:00 to 2026-12-08T17:14:42.127704+00:00
+  - user correction 52affa37 Ela esta falando errado algumas vezes ajuste isso coloque alguns efeitos de animação para deixar mais dinâmico e a pronúncia Zenya está errado ajuste também
+  - user correction 59f9ff7d Coloque o CTA ela ainda está pronunciando o nome crm errado e no início Zenya errado também faça outro vídeo esse não tá legal
+  - user correction 16f4c399 Ficou ótimo sendo que ela continua cortando algumas palavras ajuste o tempo de fala corretamente como script pra que ela não deixe uma palavra faltando e nem acelere mais o resto tá OK
+  - user correction 03e20f17 Ela não está falando de acordo com áudio
+  - assistant-msg-01a25190 regenerated character speaking exactly script with her own voice after stretching time did not fix mouth movement
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In narrated or avatar video tasks in the window, at least 80 percent reach user approval with no more than one correction turn about pronunciation, word cutting or lip sync, compared with the evidence window where the UGC video needed multiple regeneration rounds and the Dunas video needed regeneration after stretching time failed.
+    window_days: 21
+  needs_review: false
+  rationale: The evidence window shows the same rework pattern across separate video tasks. The UGC task drew successive corrections for mispronounced brand name, mispronounced acronym, cut words and missing call to action. The Dunas task showed that stretching clip time did not fix lip sync and the fix was regenerating the character speaking the exact script. Clinic and Copiloto work also drew repeated corrections for letters cutting, voice choice, background sound and sound effects. No existing system skill found by skill_search covers spoken avatar pronunciation, script timing per scene, lip sync regeneration or text fit verification. Social Publishing covers creating media and verifying the final asset in general but does not teach these checks. This skill adds a pre generation pronunciation and timing lock, a regeneration instead of stretch rule for lip sync, and a final file verification pass, which directly addresses the mechanism behind the repeated correction turns.
+  review_after: 2026-12-29T17:15:48.702854+00:00
+  reviewed_at: 2026-12-08T17:15:48.702854+00:00
+  run_id: sirun_ccbbe8e86f1c47c2bc063e2aabbc92dc

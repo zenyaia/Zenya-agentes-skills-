@@ -1,0 +1,25 @@
+name: ai_sdr_audio_funnel
+title: AI SDR Audio Funnel
+description: Configure a sales agent to send prerecorded or cloned voice audios in a CRM with reply gating, consent checks and a safe test before any client hears it.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c022341f-cd48-4aed-9362-92082fdf177f
+  - message:45cc0b05-8244-4f48-a86a-8c89a8dcdcee
+  - message:1a9e8f17-7bf7-472b-bb11-b03404ac527c
+  - message:df861e0f-90db-49bf-9deb-148d0bc9a8d5
+  - message:d5f2b1fb-c1e9-4e7d-a99b-1fcdc5719935
+  - message:assistant-msg-389d1987-ca56-f836-ae77-4ce3fa0f1ba4
+  - message:assistant-msg-41e867ea-1c7c-9520-bec3-a6310fdc1008
+  - message:assistant-msg-a472b7a9-9174-a2b5-45c3-d805c34502d6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In AI SDR audio funnel tasks in the window, at least 80 percent reach approval with no correction turn about audios sent back to back, the wrong voice owner or cloning route, or a promised dynamic audio reply the platform cannot do, and no client receives an audio before a gated test on the user's own number and no voice is cloned after consent is withdrawn, compared with the evidence window where a full sequence was blasted in a test, the platform limit surfaced only after configuration started and a voice sample was attributed to the wrong person before a withdrawn clone had to be stopped on two routes.
+    window_days: 21
+  rationale: The evidence window shows one audio funnel build hitting the same class of gap at each layer. A connected text to speech key did not power the agent's WhatsApp replies, which had no dynamic audio option and needed prerecorded creatives triggered one by one. The test then sent the whole sequence back to back and the user corrected it to one audio per client reply, sequenced inside the agent prompt, with follow up only after silence. In parallel a voice sample was attributed to the wrong owner, cloning started on a route the user had not chosen, and a later instruction not to clone had to stop both the hosted and local routes. Spoken Audio covers making a voice note file and Cold Prospecting Guardrails covers outreach caps and opt outs, but neither teaches verifying the real sending mechanism, reply gating without a hard lock, prompt contradiction checks or voice consent and revocation. This skill adds those checks as one reusable method for agent audio funnels in a CRM.
+  needs_review: false
+  review_after: 2027-01-04T06:53:00.000000+00:00
+  reviewed_at: 2026-12-14T06:53:00.000000+00:00

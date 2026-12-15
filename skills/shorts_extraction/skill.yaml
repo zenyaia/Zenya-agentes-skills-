@@ -1,0 +1,5 @@
+name: shorts_extraction
+title: Shorts Extraction
+description: Extract vertical Shorts from long videos by transcribing, scoring candidate segments, approving the list, then reframing and captioning in Remotion.
+category: Creation
+include_in_prompt: true
