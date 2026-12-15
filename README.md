@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (61)
+## Skills (69)
 
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
@@ -20,14 +20,17 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/blender_3d_workflows`
 - `skills/branded_carousel_design`
 - `skills/branded_motion_graphics_pack`
+- `skills/browser_motion_opener_promo`
 - `skills/canvas_poster_design`
 - `skills/caption_localization_delivery`
 - `skills/caveman_concise_style`
 - `skills/character_story_continuity`
+- `skills/cinematic_code_motion`
 - `skills/code_animation_style_pack`
 - `skills/codebase_knowledge_graph`
 - `skills/cold_prospecting_guardrails`
 - `skills/color_grading`
+- `skills/commercial_launch_film`
 - `skills/conversational_timeline_editing`
 - `skills/design_reference_libraries`
 - `skills/editor_caption_bridge`
@@ -44,14 +47,19 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/lipsync_dubbing_workflow`
 - `skills/marketing_growth_playbook`
 - `skills/measured_motion_direction`
+- `skills/motion_breakdown_presentation`
 - `skills/motion_design_lottie`
 - `skills/motion_reference_rebuild`
 - `skills/narrated_video_assembly`
+- `skills/paper_collage_explainer`
 - `skills/pptx_deck_production`
+- `skills/procedural_illustration_styles`
 - `skills/product_demo_walkthrough`
+- `skills/prompt_to_video_orchestration`
 - `skills/raw_take_reel_editor`
 - `skills/ready_to_post_clip_packaging`
 - `skills/reel_talking_head_edit`
+- `skills/reference_motion_profile`
 - `skills/remotion_video_production`
 - `skills/searchable_footage_archive`
 - `skills/short_clip_reframing`
@@ -70,4 +78,17 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-Atualizado em 2026-12-15.
+## Relatórios (12)
+
+- `relatorios/RELATORIO-12-SKILLS.md`
+- `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
+- `relatorios/RELATORIO-5-SKILLS-2.md`
+- `relatorios/RELATORIO-8-REPOS-INSTAGRAM.md`
+- `relatorios/RELATORIO-9-FONTES-DESIGN.md`
+- `relatorios/RELATORIO-9-SKILLS-MOTION.md`
+- `relatorios/RELATORIO-9-SKILLS-VIDEO.md`
+- `relatorios/RELATORIO-AFTER-EFFECTS.md`
+- `relatorios/RELATORIO-AWESOME-VIDEO-SKILLS.md`
+- `relatorios/RELATORIO-BANG-VOX-HUASHU-DRAWING.md`
+- `relatorios/RELATORIO-LEVA-VIDEO-3.md`
+- `relatorios/RELATORIO-OPENMONTAGE.md`

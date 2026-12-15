@@ -1,0 +1,5 @@
+name: reference_motion_profile
+title: Reference Motion Profile
+description: Measure a reference video frame by frame into a motion profile of scenes, timing and easing, rebuild it in Remotion and self-correct against the reference with contact sheets.
+category: Creation
+include_in_prompt: true

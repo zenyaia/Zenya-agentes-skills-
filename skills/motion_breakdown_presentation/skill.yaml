@@ -1,0 +1,5 @@
+name: motion_breakdown_presentation
+title: Motion Breakdown Presentation
+description: Present a finished motion video in sync with the rough drafts and versions it grew from, exporting a draft-to-final breakdown MP4 for client pitches and process proof.
+category: Creation
+include_in_prompt: true
