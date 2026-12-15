@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (72)
+## Skills (73)
 
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
@@ -38,6 +38,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/ffmpeg_video_operations`
 - `skills/focus_friendly_answers`
 - `skills/frontend_visual_design`
+- `skills/google_maps_lead_mining`
 - `skills/gsap_web_animation`
 - `skills/herk_review_gated_editing`
 - `skills/html_video_composition`
@@ -81,7 +82,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-## Relatórios (15)
+## Relatórios (16)
 
 - `relatorios/RELATORIO-12-SKILLS.md`
 - `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
@@ -94,6 +95,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `relatorios/RELATORIO-AWESOME-VIDEO-SKILLS.md`
 - `relatorios/RELATORIO-BANG-VOX-HUASHU-DRAWING.md`
 - `relatorios/RELATORIO-CAPITE.md`
+- `relatorios/RELATORIO-GOOGLE-MAPS-SCRAPER.md`
 - `relatorios/RELATORIO-KEYBOARDSOUNDS.md`
 - `relatorios/RELATORIO-LEVA-VIDEO-3.md`
 - `relatorios/RELATORIO-OPENMONTAGE.md`

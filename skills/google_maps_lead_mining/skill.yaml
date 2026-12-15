@@ -1,0 +1,5 @@
+name: google_maps_lead_mining
+title: Google Maps Lead Mining
+description: Mineração de leads locais do Google Maps por nicho e cidade (telefone, e-mail, Instagram, pixel de anúncio), com priorização A/B/C, deduplicação, opt-out e as proteções de prospecção da Zenya.
+category: Marketing
+include_in_prompt: true
