@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (71)
+## Skills (72)
 
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
@@ -54,6 +54,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/motion_reference_rebuild`
 - `skills/narrated_video_assembly`
 - `skills/paper_collage_explainer`
+- `skills/polished_screen_demo`
 - `skills/pptx_deck_production`
 - `skills/procedural_illustration_styles`
 - `skills/product_demo_walkthrough`
@@ -80,7 +81,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-## Relatórios (14)
+## Relatórios (15)
 
 - `relatorios/RELATORIO-12-SKILLS.md`
 - `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
@@ -96,3 +97,4 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `relatorios/RELATORIO-KEYBOARDSOUNDS.md`
 - `relatorios/RELATORIO-LEVA-VIDEO-3.md`
 - `relatorios/RELATORIO-OPENMONTAGE.md`
+- `relatorios/RELATORIO-RECORDLY.md`

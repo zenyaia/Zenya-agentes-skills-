@@ -1,0 +1,5 @@
+name: polished_screen_demo
+title: Polished Screen Demo
+description: Acabamento de demo de tela do painel Zenya com zoom suave ancorado no clique, cursor calmo e suavizado, destaque de clique, fundo e moldura nas cores oficiais, variantes 16:9 e 9:16, render local.
+category: Creation
+include_in_prompt: true
