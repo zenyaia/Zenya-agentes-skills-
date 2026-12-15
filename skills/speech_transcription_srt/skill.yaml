@@ -1,0 +1,5 @@
+name: speech_transcription_srt
+title: Speech Transcription SRT
+description: Transcribe Portuguese speech to timed SRT or VTT captions with model choice, brand-term correction, reading-speed checks and timestamp validation, without installing heavy runtimes unasked.
+category: Creation
+include_in_prompt: true

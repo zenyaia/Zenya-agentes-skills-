@@ -1,0 +1,5 @@
+name: authorized_video_download
+title: Authorized Video Download
+description: Download the user's own or licensed video with the local yt-dlp venv at the requested format and resolution, verifying the file afterwards and respecting platform terms and rights.
+category: Creation
+include_in_prompt: true

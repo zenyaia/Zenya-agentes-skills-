@@ -1,0 +1,5 @@
+name: html_video_composition
+title: HTML Video Composition
+description: Compose deterministic HTML-style video scenes with seekable time-driven animation and render social MP4 locally, editable text and colors, contact-sheet QA before delivery.
+category: Creation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: motion_reference_rebuild
+title: Motion Reference Rebuild
+description: Rebuild a reference motion-graphics video as an editable code project with swappable text, colors and timing, comparing rebuild against reference side by side without copying brand, speech or music.
+category: Creation
+include_in_prompt: true

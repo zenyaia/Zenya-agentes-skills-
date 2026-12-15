@@ -1,0 +1,5 @@
+name: threejs_3d_scene
+title: Three.js 3D Scene
+description: Build current-API three.js scenes with a centered rotating logo or object, soft lighting and orbiting camera, delivered as a checked HTML page or deterministic video frames in brand colors.
+category: Creation
+include_in_prompt: true

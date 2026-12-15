@@ -1,0 +1,5 @@
+name: ffmpeg_video_operations
+title: FFmpeg Video Operations
+description: Cut, convert, resize to 9:16, compress, extract audio or frames, burn captions and export social-ready MP4 with local FFmpeg, verifying output specs and frames before delivery.
+category: Creation
+include_in_prompt: true
