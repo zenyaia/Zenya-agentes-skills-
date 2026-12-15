@@ -1,0 +1,5 @@
+name: browser_automation_testing
+title: Browser Automation and UI Testing
+description: Testar site e interface no Chrome local isolado via Chrome DevTools MCP, navegar, clicar, preencher formulário de teste, screenshot desktop e mobile emulado, snapshot de acessibilidade e relatório com evidência classificada.
+category: Creation
+include_in_prompt: true

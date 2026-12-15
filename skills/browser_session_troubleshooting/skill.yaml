@@ -1,0 +1,5 @@
+name: browser_session_troubleshooting
+title: Browser Session Troubleshooting
+description: Diagnosticar e recuperar a sessão do Chrome DevTools MCP local, instalação pinada, perfil isolado, flags seguras sem telemetria, proxy, sandbox, timeout e sessões paralelas sem conflito.
+category: Creation
+include_in_prompt: true

@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (74)
+## Skills (78)
 
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
@@ -21,15 +21,17 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/blender_3d_workflows`
 - `skills/branded_carousel_design`
 - `skills/branded_motion_graphics_pack`
+- `skills/browser_automation_testing`
 - `skills/browser_motion_opener_promo`
+- `skills/browser_session_troubleshooting`
 - `skills/canvas_poster_design`
 - `skills/caption_localization_delivery`
 - `skills/caveman_concise_style`
 - `skills/character_story_continuity`
 - `skills/cinematic_code_motion`
+- `skills/cnpj_public_data_prospecting`
 - `skills/code_animation_style_pack`
 - `skills/codebase_knowledge_graph`
-- `skills/cnpj_public_data_prospecting`
 - `skills/cold_prospecting_guardrails`
 - `skills/color_grading`
 - `skills/commercial_launch_film`
@@ -79,11 +81,13 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/video_toolkit_triage`
 - `skills/viral_hooks`
 - `skills/visual_html_explainer`
+- `skills/web_debugging_network`
+- `skills/web_performance_accessibility_audit`
 - `skills/webapp_testing_playwright`
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-## Relatórios (17)
+## Relatórios (20)
 
 - `relatorios/RELATORIO-12-SKILLS.md`
 - `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
@@ -93,9 +97,12 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `relatorios/RELATORIO-9-SKILLS-MOTION.md`
 - `relatorios/RELATORIO-9-SKILLS-VIDEO.md`
 - `relatorios/RELATORIO-AFTER-EFFECTS.md`
+- `relatorios/RELATORIO-AUDITORIA-ARQUITETURA-SKILLS.md`
+- `relatorios/RELATORIO-AUDITORIA-CHROME-DEVTOOLS-MCP.md`
 - `relatorios/RELATORIO-AWESOME-VIDEO-SKILLS.md`
 - `relatorios/RELATORIO-BANG-VOX-HUASHU-DRAWING.md`
 - `relatorios/RELATORIO-CAPITE.md`
+- `relatorios/RELATORIO-CHROME-DEVTOOLS-MCP.md`
 - `relatorios/RELATORIO-CNPJ-RECEITA-FEDERAL.md`
 - `relatorios/RELATORIO-GOOGLE-MAPS-SCRAPER.md`
 - `relatorios/RELATORIO-KEYBOARDSOUNDS.md`

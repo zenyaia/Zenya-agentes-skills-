@@ -1,0 +1,5 @@
+name: web_performance_accessibility_audit
+title: Web Performance and Accessibility Audit
+description: Auditar velocidade e acessibilidade de site com trace de performance, Core Web Vitals LCP CLS INP, Lighthouse acessibilidade SEO boas práticas e emulação mobile no Chrome local isolado via Chrome DevTools MCP.
+category: Creation
+include_in_prompt: true

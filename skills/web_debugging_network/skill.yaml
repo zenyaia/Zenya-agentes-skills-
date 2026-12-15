@@ -1,0 +1,5 @@
+name: web_debugging_network
+title: Web Debugging and Network Analysis
+description: Investigar erro de site com console JavaScript, stack trace, requisições de rede, API, webhook, status HTTP, latência e redirecionamento no Chrome local isolado via Chrome DevTools MCP, com diagnóstico por evidência.
+category: Creation
+include_in_prompt: true
