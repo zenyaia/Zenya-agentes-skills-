@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (42)
+## Skills (46)
 
 - `skills/aggressive_video_cutting`
 - `skills/ai_sdr_audio_funnel`
@@ -18,7 +18,9 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/branded_carousel_design`
 - `skills/branded_motion_graphics_pack`
 - `skills/canvas_poster_design`
+- `skills/caption_localization_delivery`
 - `skills/caveman_concise_style`
+- `skills/character_story_continuity`
 - `skills/code_animation_style_pack`
 - `skills/codebase_knowledge_graph`
 - `skills/cold_prospecting_guardrails`
@@ -35,6 +37,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/measured_motion_direction`
 - `skills/motion_design_lottie`
 - `skills/pptx_deck_production`
+- `skills/product_demo_walkthrough`
 - `skills/raw_take_reel_editor`
 - `skills/reel_talking_head_edit`
 - `skills/remotion_video_production`
@@ -45,6 +48,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/ui_ux_design_system`
 - `skills/vertical_video_editing`
 - `skills/video_spec_briefing`
+- `skills/video_toolkit_triage`
 - `skills/viral_hooks`
 - `skills/visual_html_explainer`
 - `skills/webapp_testing_playwright`

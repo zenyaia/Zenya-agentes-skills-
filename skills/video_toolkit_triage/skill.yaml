@@ -1,0 +1,5 @@
+name: video_toolkit_triage
+title: Video Toolkit Triage
+description: Triage curated lists and new video tools for agents by duplicate check, license, security surface and cost, prove value on the same brief against a no-tool baseline, and adopt only the method as a local skill.
+category: Creation
+include_in_prompt: true

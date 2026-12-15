@@ -1,0 +1,5 @@
+name: caption_localization_delivery
+title: Caption Localization Delivery
+description: Deliver sidecar SRT and VTT captions anchored to real speech, localized variants with reading-speed checks, safe-zone and contrast QA, and a per-platform delivery package.
+category: Creation
+include_in_prompt: true

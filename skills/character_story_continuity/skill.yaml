@@ -1,0 +1,5 @@
+name: character_story_continuity
+title: Character Story Continuity
+description: Keep one character identical across scenes with a locked character sheet, reference-derived generation, continuity ledger, emotion arc and contact-sheet drift check.
+category: Creation
+include_in_prompt: true
