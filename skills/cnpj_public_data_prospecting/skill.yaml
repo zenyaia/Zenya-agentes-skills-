@@ -1,0 +1,5 @@
+name: cnpj_public_data_prospecting
+title: CNPJ Public Data Prospecting
+description: Qualificação de leads pela base pública de CNPJ da Receita Federal (CNAE, município, porte, idade, situação ativa), rota leve por API gratuita e pipeline combinado com a mineração do Google Maps, com as proteções de prospecção da Zenya.
+category: Marketing
+include_in_prompt: true
