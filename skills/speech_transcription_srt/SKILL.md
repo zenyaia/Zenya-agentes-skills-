@@ -25,3 +25,7 @@ Use para transcrever vídeo/áudio em português e gerar legenda .srt/.vtt com t
 ## Limits
 - Sem instalar o pacote pesado nem baixar modelo sem decisão do usuário sobre tamanho/tempo.
 - Transcrição automática erra nome, número e termo técnico: peça final passa por conferência humana do texto.
+
+## Ferramenta instalada (2026-12-15)
+
+faster-whisper leve instalado a pedido do usuário em `~/workspace/tools/faster-whisper/` (venv próprio, modelo base baixado e testado transcrevendo a narração do Reels de Ligações em português com tempos por palavra). Contorno necessário neste ambiente: decodificar o áudio antes com FFmpeg para WAV 16 kHz mono e passar o array ao modelo, porque a leitura direta de MP3 falha por incompatibilidade de versão do PyAV. Modelo maior (small/medium) só baixar quando a precisão pedir.
