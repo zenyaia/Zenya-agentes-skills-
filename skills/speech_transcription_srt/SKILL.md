@@ -29,3 +29,41 @@ Use para transcrever vídeo/áudio em português e gerar legenda .srt/.vtt com t
 ## Ferramenta instalada (2026-12-15)
 
 faster-whisper leve instalado a pedido do usuário em `~/workspace/tools/faster-whisper/` (venv próprio, modelo base baixado e testado transcrevendo a narração do Reels de Ligações em português com tempos por palavra). Contorno necessário neste ambiente: decodificar o áudio antes com FFmpeg para WAV 16 kHz mono e passar o array ao modelo, porque a leitura direta de MP3 falha por incompatibilidade de versão do PyAV. Modelo maior (small/medium) só baixar quando a precisão pedir.
+
+## Glossário de correção em duas classes (2026-12-20)
+
+Método adaptado de leitura do kit plasdigital/edicao-video-kit-aluno (sem
+licença; nada copiado). Transcritor erra nome de ferramenta/marca escrevendo
+como ouviu; a correção é governada, não automática cega:
+
+- **troca** — o erro só existe como erro (grafia que nunca é palavra certa):
+  pode aplicar em lote, depois de mostrar a lista ao Sr. Wendell.
+- **aviso** — a forma errada também é palavra de verdade da língua: nunca
+  trocar sozinho; mostrar o trecho e decidir caso a caso pelo contexto.
+- Mostrar antes de aplicar, sempre: lista do que mudaria, com trecho e tempo.
+  Palpite incerto entra como aviso, não como troca.
+- Corrigir transcrição legível e arquivo de tempos por palavra juntos; a
+  palavra corrigida herda o tempo das originais, para legenda/karaokê não
+  dessincronizar.
+- Termo novo errado vira linha nova no glossário do projeto (tipo, como o
+  transcritor escreveu, forma certa), sem regex inventada na hora.
+- Semente Zenya (termos nossos): fala "Zênia" escreve-se **Zenya**; "Zenya IA"
+  nunca vira "Zenia"/"Gênia"; nomes do sistema (Bruna, Copiloto, funil) e
+  ferramentas que usamos entram como troca só após a primeira ocorrência real
+  conferida ouvindo o trecho.
+- Não "melhorar" a fala: transcrição registra o que foi dito; corrige-se só
+  o que o transcritor ouviu errado. Número, nome próprio e sigla conferem
+  ouvindo o trecho curto antes da peça final.
+
+## Arquivo de palavras e cache (2026-12-20)
+
+- Guardar, além do SRT, um arquivo simples de uma palavra por linha
+  (índice|início|fim|texto, segundos): é ele que alimenta corte por palavra,
+  marcador de erro (`spoken_take_marker_cutting`), legenda karaokê e entrada
+  de motion na palavra certa.
+- Cache por arquivo+modelo: fonte inalterada não se re-transcreve; trocou o
+  vídeo (ex.: versão cortada) ou o modelo, é transcrição nova. Isso economiza
+  tempo e evita legenda com tempo do original sobre vídeo cortado.
+- Modelo pequeno para ler/cortar; subir de modelo só quando o tempo da
+  palavra derrapar num corte que depende dele — modelo pesado é decisão do
+  Sr. Wendell pelo tamanho/tempo, nunca download silencioso.

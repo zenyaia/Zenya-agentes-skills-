@@ -31,3 +31,25 @@ Use para operação direta de mídia sem abrir editor: cortar trecho, converter 
 ## Limits
 - Não instalar FFmpeg nem pacote novo sem necessidade: já está presente; se faltar em outra máquina, apresentar opção gratuita antes.
 - Não usar receita de terceiro copiada literalmente em produção sem conferir parâmetros; comando que não foi testado na saída não é entrega.
+
+## Mixagem e volume com alvo medido (2026-12-20)
+
+Método adaptado de leitura do kit plasdigital/edicao-video-kit-aluno (sem
+licença; comandos reescritos/conferidos localmente, nada copiado):
+
+- Voz e efeitos em pistas separadas até a mixagem final; uma trilha de
+  efeitos da mesma duração do vídeo, misturada sem normalização automática
+  que abaixe a voz, com limitador na saída. Conferir canais (mono × estéreo)
+  e duração das pistas antes: trilha mais longa/curta é a causa clássica de
+  "áudio sumiu depois da mixagem".
+- Alvo de internet medido, não chutado: cerca de -16 LUFS integrado e true
+  peak abaixo de -1 dBTP na peça final (loudnorm em duas passadas quando é
+  master; uma passada só para prévia). Medir de novo depois de codificar.
+- Voz com passa-altas suave (ordem de 65 Hz) tira ronco sem afinar a fala;
+  efeito nunca compete com sílaba importante (ducking ou volume menor).
+- Juntar trechos de formatos diferentes: normalizar codec, dimensões, fps,
+  timescale e espaço de cor de cada entrada antes do concat; concat com
+  stream copy presumindo compatibilidade é defeito esperando acontecer.
+- Corte em série: re-encodar trecho a trecho (quadro exato), fade de áudio
+  de ~30 ms por emenda e conferência da duração final contra o plano —
+  ver `spoken_take_marker_cutting`.
