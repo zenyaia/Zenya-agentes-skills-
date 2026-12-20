@@ -6,8 +6,9 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (78)
+## Skills (83)
 
+- `skills/advertising_policy_limited_diagnosis`
 - `skills/after_effects_expressions_scripts`
 - `skills/aggressive_video_cutting`
 - `skills/ai_sdr_audio_funnel`
@@ -38,6 +39,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/conversational_timeline_editing`
 - `skills/design_reference_libraries`
 - `skills/editor_caption_bridge`
+- `skills/evaluate_marketing_tool_against_incumbent`
 - `skills/ffmpeg_video_operations`
 - `skills/focus_friendly_answers`
 - `skills/frontend_visual_design`
@@ -53,6 +55,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/lipsync_dubbing_workflow`
 - `skills/marketing_growth_playbook`
 - `skills/measured_motion_direction`
+- `skills/meta_ads_measurement_draft_setup`
 - `skills/motion_breakdown_presentation`
 - `skills/motion_design_lottie`
 - `skills/motion_reference_rebuild`
@@ -71,7 +74,9 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/searchable_footage_archive`
 - `skills/short_clip_reframing`
 - `skills/shorts_extraction`
+- `skills/social_visibility_engagement`
 - `skills/speech_transcription_srt`
+- `skills/spoken_take_marker_cutting`
 - `skills/spoken_video_finishing`
 - `skills/static_site_publishing_verification`
 - `skills/threejs_3d_scene`
@@ -87,7 +92,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
 
-## Relatórios (20)
+## Relatórios (21)
 
 - `relatorios/RELATORIO-12-SKILLS.md`
 - `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
@@ -104,6 +109,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `relatorios/RELATORIO-CAPITE.md`
 - `relatorios/RELATORIO-CHROME-DEVTOOLS-MCP.md`
 - `relatorios/RELATORIO-CNPJ-RECEITA-FEDERAL.md`
+- `relatorios/RELATORIO-EDICAO-VIDEO-KIT.md`
 - `relatorios/RELATORIO-GOOGLE-MAPS-SCRAPER.md`
 - `relatorios/RELATORIO-KEYBOARDSOUNDS.md`
 - `relatorios/RELATORIO-LEVA-VIDEO-3.md`
