@@ -6,7 +6,7 @@ Cada pasta em `skills/` é uma skill própria, reescrita a partir de referência
 
 Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/` registram fontes, licenças e o que ficou de fora.
 
-## Skills (83)
+## Skills (86)
 
 - `skills/advertising_policy_limited_diagnosis`
 - `skills/after_effects_expressions_scripts`
@@ -54,7 +54,9 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/launch_brag_video`
 - `skills/lipsync_dubbing_workflow`
 - `skills/marketing_growth_playbook`
+- `skills/marketplace_no_stock_supplier_first`
 - `skills/measured_motion_direction`
+- `skills/mercado_livre_vendas_especialista`
 - `skills/meta_ads_measurement_draft_setup`
 - `skills/motion_breakdown_presentation`
 - `skills/motion_design_lottie`
@@ -82,6 +84,7 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/threejs_3d_scene`
 - `skills/ui_ux_design_system`
 - `skills/vertical_video_editing`
+- `skills/video_reverse_engineering`
 - `skills/video_spec_briefing`
 - `skills/video_toolkit_triage`
 - `skills/viral_hooks`
@@ -91,27 +94,3 @@ Originais de terceiros não são incluídos aqui; os relatórios em `relatorios/
 - `skills/webapp_testing_playwright`
 - `skills/youtube_channel_agent`
 - `skills/youtube_strategy_system`
-
-## Relatórios (21)
-
-- `relatorios/RELATORIO-12-SKILLS.md`
-- `relatorios/RELATORIO-3-AE-ALTERNATIVES.md`
-- `relatorios/RELATORIO-5-SKILLS-2.md`
-- `relatorios/RELATORIO-8-REPOS-INSTAGRAM.md`
-- `relatorios/RELATORIO-9-FONTES-DESIGN.md`
-- `relatorios/RELATORIO-9-SKILLS-MOTION.md`
-- `relatorios/RELATORIO-9-SKILLS-VIDEO.md`
-- `relatorios/RELATORIO-AFTER-EFFECTS.md`
-- `relatorios/RELATORIO-AUDITORIA-ARQUITETURA-SKILLS.md`
-- `relatorios/RELATORIO-AUDITORIA-CHROME-DEVTOOLS-MCP.md`
-- `relatorios/RELATORIO-AWESOME-VIDEO-SKILLS.md`
-- `relatorios/RELATORIO-BANG-VOX-HUASHU-DRAWING.md`
-- `relatorios/RELATORIO-CAPITE.md`
-- `relatorios/RELATORIO-CHROME-DEVTOOLS-MCP.md`
-- `relatorios/RELATORIO-CNPJ-RECEITA-FEDERAL.md`
-- `relatorios/RELATORIO-EDICAO-VIDEO-KIT.md`
-- `relatorios/RELATORIO-GOOGLE-MAPS-SCRAPER.md`
-- `relatorios/RELATORIO-KEYBOARDSOUNDS.md`
-- `relatorios/RELATORIO-LEVA-VIDEO-3.md`
-- `relatorios/RELATORIO-OPENMONTAGE.md`
-- `relatorios/RELATORIO-RECORDLY.md`

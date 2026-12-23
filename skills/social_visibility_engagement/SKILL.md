@@ -22,7 +22,7 @@
 
 - Confirm the total daily volume before scheduling recurring rounds, stating profiles per round and rounds per day as one daily total, since a per round number read as a per day number triples the activity.
 
-- Like the post as well as commenting when the user asked for both, space each account by the interval the user set, and stop the round at the first platform limit signal.
+- Like the post as well as commenting when the user asked for both, space each account by the interval the user set, and stop the round at the first platform limit signal in a structured status or error field.
 
 - Check what the available route can actually do before promising a round. When the connector cannot like or create a top level comment on another profile, use `browser.browse` on the site as the user account and verify each like and comment landed before moving to the next account.
 
@@ -36,7 +36,13 @@
 
 - Keep the reply inside the approved model wording. A new situation the model does not cover goes back to the user instead of becoming an invented reply.
 
-- Record which posts were actually checked for replies and which were inaccessible in a monitoring round. An empty notification list does not prove a post has no reply, so retry the inaccessible post in a later round and report the gap instead of calling the round all clear.
+- Record which posts were actually checked for replies and which were inaccessible in a monitoring round. An empty notification list does not prove a post has no reply, so retry an inaccessible post once in a later round and report the gap instead of calling the round all clear.
+
+- Stop every platform call in a monitoring round at the first rate limit signal, including resolving post IDs for the next part of the round. Record which part was checked, which part was not and which posts still lack a resolved ID, then resume the unchecked part next round instead of reporting the round complete or all clear.
+
+- Read a rate limit from the structured status or error field of the response, never from a substring search across the whole payload. Post and media IDs can contain the digits of a limit code by chance, and aborting on those digits wastes the round and then needs a corrective rerun. When a call fails, quote its actual error text in the round record before deciding whether it was a limit, a missing entity or a connector gap.
+
+- Keep a known gap register for posts the connector repeatedly cannot resolve or load, with the post, the exact error and the last attempt. Retry those on a slower cadence than every monitoring round, exclude them from the checked count, and state coverage as checked out of total so a persistent gap is neither re-probed all day nor hidden inside an all clear.
 
 ## Available connectors
 

@@ -4,6 +4,8 @@
 
 - Resolve the ad account, business portfolio, Page, Instagram account, messaging destination and dataset or pixel first, and confirm the account can actually select each asset it will need. An asset the user owns is not proof the ad account holds advertising permission for it, and an empty asset list is a permission finding to report, not a reason to publish around it.
 
+- Treat reconnecting an expired ad account connection and activating the right account as two separate states. After a reconnect, read back which business portfolio and ad account are actually active, how many accounts are active under each, and whether leads that arrived from ads are now identified with their campaign. A green checklist can sit beside unidentified leads when the active account belongs to a different portfolio than the one that ran the ads, so name that mismatch and never switch the activation without the user choosing which account is correct.
+
 - Use the Meta connector route by default and follow its campaign, audience and signals guidance. Use `browser.browse` on Ads Manager or Events Manager only when the user explicitly asks for the website for this task, and say which route the work is running on.
 
 - Check for an existing pixel or dataset before creating one, since a second pixel on the same site counts events twice. Report the existing dataset, whether it has ever received events and whether the domain is added and verified, as three separate facts.
@@ -68,7 +70,7 @@
 
 - When existing posts cannot be selected as creatives, stop at the permission finding and name the asset that is missing. Do not force a publish, substitute a different post or report the draft complete while a named field did not save.
 
-- Close with a done and pending list that separates saved and verified work from filling audiences, unreceived events, domain verification, asset permission and budget choice. Schedule a read only recheck when states are still settling, and keep that recheck free of publishing, activation and edits.
+- Close with a done and pending list that separates saved and verified work from filling audiences, unreceived events, domain verification, asset permission, an active account mismatch after a reconnect and budget choice. Schedule a read only recheck when states are still settling, and keep that recheck free of publishing, activation and edits.
 
 ## Available connectors
 
